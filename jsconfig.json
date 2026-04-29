@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
+    "baseUrl": "ollyj.net",
     "paths": {
       "@/components/*": ["components/*"],
       "@/data/*": ["data/*"],
